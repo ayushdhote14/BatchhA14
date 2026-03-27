@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="Basic.CoofiguratonAnnotation"/>
+      <class name="DDT.ReadFromExcel"/>
+      <class name="Basic.IgnoreTestScript"/>
+      <class name="DDT.DdtPractice2"/>
+      <class name="Basic.TimeOutUsage"/>
+      <class name="Basic.TestNgMainMethod"/>
+      <class name="Basic.HybridClass"/>
+      <class name="DDT.DataProviderAndDDT"/>
+      <class name="DDT.DynamicReadDataProviderAndDTT"/>
+      <class name="Basic.MultipleDataProviders"/>
+      <class name="Basic.DataProviderClass"/>
+      <class name="Basic.TestCase1OrangeHRM"/>
+      <class name="Basic.TestCase4"/>
+      <class name="DDT.DdtPractice"/>
+      <class name="DDT.RealTimeProperties"/>
+      <class name="Basic.Prioritization"/>
+      <class name="DDT.DiffrentData"/>
+      <class name="DDT.DdtPractice3"/>
+      <class name="Basic.TestCase1"/>
+      <class name="DDT.DdtPractice4"/>
+      <class name="DDT.ReadProperties"/>
+      <class name="Basic.DependencyBetweenTestScripts"/>
+      <class name="Basic.TestCase2"/>
+      <class name="Basic.TestCase3"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
